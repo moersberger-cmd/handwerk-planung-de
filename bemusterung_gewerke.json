@@ -1,0 +1,55 @@
+{
+  "source": "5 Gewerk-Vorlagen für Kunden-Bemusterung und Sonderwunsch-Freigabe",
+  "gewerke": [
+    {
+      "id": "bad_sanitaer",
+      "name": "Bad & Sanitär",
+      "kategorien": [
+        "Waschtisch & Armatur",
+        "WC & Betätigungsplatte",
+        "Dusche / Wanne",
+        "Heizkörper / Spiegel"
+      ]
+    },
+    {
+      "id": "fliesen",
+      "name": "Fliesen & Naturstein",
+      "kategorien": [
+        "Bodenfliese & Format",
+        "Wandfliese",
+        "Fugenfarbe",
+        "Abschlussschienen"
+      ]
+    },
+    {
+      "id": "elektro",
+      "name": "Elektro & Schalterprogramm",
+      "kategorien": [
+        "Schalterserie & Farbe",
+        "Steckdosen-Zusatzpunkte",
+        "Netzwerk / LAN",
+        "Leuchtenauslässe"
+      ]
+    },
+    {
+      "id": "boden_parkett",
+      "name": "Bodenbelag & Parkett",
+      "kategorien": [
+        "Belagsart & Dekor",
+        "Verlegerichtung",
+        "Sockelleisten",
+        "Übergangsprofile"
+      ]
+    },
+    {
+      "id": "fenster_tueren",
+      "name": "Fenster & Innentüren",
+      "kategorien": [
+        "Türblatt & Oberfläche",
+        "Drückergarnitur",
+        "Zarge",
+        "Verglasung / Lichtausschnitt"
+      ]
+    }
+  ]
+}
