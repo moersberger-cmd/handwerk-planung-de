@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "handwerk-planung-de"
+version = "1.0.0"
+description = "Zero-dependency calculation utilities for German crafts, workshops, procurement (EU thresholds 2026/2027), CNC delivery planning, farrier schedules, and real estate."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+  {name = "Marvin Mörsberger (MoersbergerIT)", email = "kontakt@moersbergerit.de"}
+]
+keywords = ["handwerk", "cnc", "vergabe", "ausschreibung", "hufschmied", "spekulationssteuer", "bemusterung", "germany"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+"Homepage" = "https://fertigungsheld.moersbergerit.de/"
+"Zuschlag" = "https://zuschlag.moersbergerit.de/"
+"HufHeld" = "https://hufheld.moersbergerit.de/"
+"AuswahlHeld" = "https://auswahlheld.moersbergerit.de/"
+"Bauakte" = "https://bauakte.moersbergerit.de/"
+"FreigabeHeld" = "https://freigabeheld.moersbergerit.de/"
+"Repository" = "https://github.com/moersberger-cmd/handwerk-planung-de"
+
+[tool.hatch.build.targets.wheel]
+only-include = ["handwerk_planung.py", "bemusterung_gewerke.json"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"handwerk_planung.py" = "handwerk_planung.py"
+"bemusterung_gewerke.json" = "bemusterung_gewerke.json"
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "handwerk_planung.py",
+  "bemusterung_gewerke.json",
+  "README.md",
+  "LICENSE",
+  "tests/*.py",
+]

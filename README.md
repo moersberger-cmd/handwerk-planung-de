@@ -14,6 +14,8 @@ Passende Web-Anwendungen aus dem gleichen Haus:
 - [FertigungsHeld](https://fertigungsheld.moersbergerit.de/) – Kapazitätsplanung und Liefertermin-Prüfung für kleine CNC- und Metallwerkstätten
 - [HufHeld](https://hufheld.moersbergerit.de/) – Touren-, Termin- und Kundenverwaltung für Hufschmiede und Hufpfleger
 - [AuswahlHeld](https://auswahlheld.moersbergerit.de/) – Digitale Bemusterung und Sonderwunsch-Freigabe ohne Kundenkonto
+- [Bauakte](https://bauakte.moersbergerit.de/) – Baustellendokumentation vor Verdeckung und Gewerkübergabe
+- [FreigabeHeld](https://freigabeheld.moersbergerit.de/) – Druckfreigabe und Korrekturabzug per Link ohne Kundenkonto
 - [VerwalterHeld](https://verwalterheld.moersbergerit.de/) – Laufende Mieteingänge, Rückstände und Betriebskosten
 - [ImmoHeld](https://immoheld.moersbergerit.de/) – Haus- und Wohnungsverkauf ohne Makler
 

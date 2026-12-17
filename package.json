@@ -1,0 +1,43 @@
+{
+  "name": "handwerk-planung-de",
+  "version": "1.0.0",
+  "description": "Zero-dependency calculation utilities for German crafts, workshops, procurement (EU thresholds 2026/2027), CNC delivery planning, farrier schedules, and real estate.",
+  "type": "module",
+  "main": "./handwerk-planung.mjs",
+  "exports": {
+    ".": "./handwerk-planung.mjs",
+    "./bemusterung_gewerke.json": "./bemusterung_gewerke.json"
+  },
+  "files": [
+    "handwerk-planung.mjs",
+    "bemusterung_gewerke.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "handwerk",
+    "cnc",
+    "vergabe",
+    "ausschreibung",
+    "hufschmied",
+    "spekulationssteuer",
+    "bemusterung",
+    "germany"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://fertigungsheld.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/handwerk-planung-de.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/handwerk-planung-de/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
